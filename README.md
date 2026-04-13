@@ -1,6 +1,6 @@
 # ⚡ NIM Enterprise Readiness Scorecard
 
-> A live API audit tool that evaluates NVIDIA NIM inference microservices against the 5 dimensions enterprise procurement teams use to qualify AI infrastructure — and surfaces product gaps with PM-ready recommendations.
+> A live API audit tool that evaluates NVIDIA NIM inference microservices against the 5 dimensions enterprise procurement teams use to qualify AI infrastructure and surfaces product gaps with PM-ready recommendations.
 
 **Built by Vaishnavi Awasthi** · MEM @ Duke University · [LinkedIn](https://linkedin.com/in/yourhandle)
 
@@ -8,7 +8,7 @@
 
 ## What This Is
 
-Enterprise buyers — banks, hospitals, defense contractors — evaluate AI inference infrastructure against a strict checklist before signing: latency SLAs, reliability under load, graceful error handling, streaming support, and multi-model flexibility. No tool existed to run this evaluation automatically against NVIDIA NIM.
+Enterprise buyers like banks, hospitals, defense contractors evaluate AI inference infrastructure against a strict checklist before signing: latency SLAs, reliability under load, graceful error handling, streaming support, and multi-model flexibility. No tool existed to run this evaluation automatically against NVIDIA NIM.
 
 This tool does exactly that. It calls the live NIM API, measures real performance data across 5 dimensions, scores each one, identifies product gaps, and outputs a structured Enterprise Readiness Report — the kind an IT director hands to a procurement committee.
 
